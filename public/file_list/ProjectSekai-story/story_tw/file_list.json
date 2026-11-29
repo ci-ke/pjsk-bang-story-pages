@@ -749,6 +749,10 @@
 },
 {
 "type": "file",
+"name": "talk_event_188.txt"
+},
+{
+"type": "file",
 "name": "talk_grade1.txt"
 },
 {
@@ -956,6 +960,10 @@
 {
 "type": "file",
 "name": "1261_星乃一歌_R4 震驚的早晨 (event_182).txt"
+},
+{
+"type": "file",
+"name": "1290_星乃一歌_R4 為「你」編織的話語 (event_188).txt"
 }
 ]
 },
@@ -1154,6 +1162,10 @@
 {
 "type": "file",
 "name": "1265_天馬咲希_R2 為了抓住心願！ (event_182).txt"
+},
+{
+"type": "file",
+"name": "1289_天馬咲希_R4 夜風帶走的真心話 (event_188).txt"
 }
 ]
 },
@@ -1340,6 +1352,10 @@
 {
 "type": "file",
 "name": "1271_望月穗波_RB Happy Birthday!! 2026.txt"
+},
+{
+"type": "file",
+"name": "1291_望月穗波_R4 散步時的小麻煩 (event_188).txt"
 }
 ]
 },
@@ -1534,6 +1550,10 @@
 {
 "type": "file",
 "name": "1263_日野森志步_R4 每天的例行公事 (event_182).txt"
+},
+{
+"type": "file",
+"name": "1293_日野森志步_R2 推薦餐點是醬油拉麵 (event_188).txt"
 }
 ]
 },
@@ -5374,6 +5394,10 @@
 {
 "type": "file",
 "name": "1238_巡音流歌_R4 興奮到極點的舞台！ (event_179).txt"
+},
+{
+"type": "file",
+"name": "1292_巡音流歌 (Ln)_R3 在低垂著眼的你身旁 (event_188).txt"
 }
 ]
 },
@@ -12972,6 +12996,44 @@
 "name": "187-08 起跑線.txt"
 }
 ]
+},
+{
+"type": "dir",
+"name": "188 仰望夜空，繁星隱沒 (Ln_天馬咲希)",
+"children": [
+{
+"type": "file",
+"name": "188-01 專場LIVE行前會！.txt"
+},
+{
+"type": "file",
+"name": "188-02 連繫心的音色.txt"
+},
+{
+"type": "file",
+"name": "188-03 有些不對勁.txt"
+},
+{
+"type": "file",
+"name": "188-04 那時的回憶.txt"
+},
+{
+"type": "file",
+"name": "188-05 專場LIVE當天.txt"
+},
+{
+"type": "file",
+"name": "188-06 將Leo／need的音樂.txt"
+},
+{
+"type": "file",
+"name": "188-07 狂熱，然後.txt"
+},
+{
+"type": "file",
+"name": "188-08 察覺到的心意是.txt"
+}
+]
 }
 ]
 },
@@ -15534,6 +15596,10 @@
 {
 "type": "file",
 "name": "437 Overcome one's limits AFTER LIVE (event_187).txt"
+},
+{
+"type": "file",
+"name": "438 仰望夜空，繁星隱沒 AFTER LIVE (event_188).txt"
 }
 ]
 }
