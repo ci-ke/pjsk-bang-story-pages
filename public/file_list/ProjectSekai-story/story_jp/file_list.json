@@ -893,6 +893,10 @@
 },
 {
 "type": "file",
+"name": "talk_event_228.txt"
+},
+{
+"type": "file",
 "name": "talk_grade1.txt"
 },
 {
@@ -2690,6 +2694,10 @@
 {
 "type": "file",
 "name": "1496_日野森雫_R4 こぼれる涙も抱きしめて (event_225).txt"
+},
+{
+"type": "file",
+"name": "1506_日野森雫_RB Happy Birthday！！2026.txt"
 }
 ]
 },
@@ -2916,6 +2924,10 @@
 {
 "type": "file",
 "name": "1478_小豆沢こはね_R4 飛び込んだ先の大手柄 (event_219).txt"
+},
+{
+"type": "file",
+"name": "1505_小豆沢こはね_R2 頼りになる味方 (event_228).txt"
 }
 ]
 },
@@ -3126,6 +3138,10 @@
 {
 "type": "file",
 "name": "1468_白石杏_R3 交流は折り紙で！ (event_216).txt"
+},
+{
+"type": "file",
+"name": "1502_白石杏_R4 集中できない授業 (event_228).txt"
 }
 ]
 },
@@ -3352,6 +3368,10 @@
 {
 "type": "file",
 "name": "1495_東雲彰人_RB Happy Birthday！！2026.txt"
+},
+{
+"type": "file",
+"name": "1503_東雲彰人_R4 挑発には挑発を (event_228).txt"
 }
 ]
 },
@@ -3578,6 +3598,10 @@
 {
 "type": "file",
 "name": "1466_青柳冬弥_R4 初めて分かち合う喜び (event_216).txt"
+},
+{
+"type": "file",
+"name": "1501_青柳冬弥_R4 『熱』の輪郭を手に (event_228).txt"
 }
 ]
 },
@@ -5826,6 +5850,10 @@
 {
 "type": "file",
 "name": "1498_鏡音リン (MMJ)_R4 きらめく笑顔の先には (event_225).txt"
+},
+{
+"type": "file",
+"name": "1504_鏡音リン (VBS)_R3 こぼれた安堵 (event_228).txt"
 }
 ]
 },
@@ -15574,6 +15602,44 @@
 "name": "227-20 Leo／need  Memories 20.txt"
 }
 ]
+},
+{
+"type": "dir",
+"name": "228 Spark the Pulse (VBS_青柳冬弥)",
+"children": [
+{
+"type": "file",
+"name": "228-01 焦燥.txt"
+},
+{
+"type": "file",
+"name": "228-02 もたらされた知らせ.txt"
+},
+{
+"type": "file",
+"name": "228-03 それぞれの今.txt"
+},
+{
+"type": "file",
+"name": "228-04 思わぬ提案.txt"
+},
+{
+"type": "file",
+"name": "228-05 懐かしい熱さ.txt"
+},
+{
+"type": "file",
+"name": "228-06 伝えたいことは.txt"
+},
+{
+"type": "file",
+"name": "228-07 ぶつける想い.txt"
+},
+{
+"type": "file",
+"name": "228-08 この火で世界を.txt"
+}
+]
 }
 ]
 },
@@ -18640,6 +18706,14 @@
 {
 "type": "file",
 "name": "524 My Searing Light アフターライブ (event_225).txt"
+},
+{
+"type": "file",
+"name": "527 Spark the Pulse アフターライブ (event_228).txt"
+},
+{
+"type": "file",
+"name": "528 HAPPY BIRTHDAYライブ 雫 2026.txt"
 }
 ]
 }
