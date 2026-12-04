@@ -14950,6 +14950,10 @@
 {
 "type": "file",
 "name": "2326_Rinko Shirokane_R5 Ever Forward.txt"
+},
+{
+"type": "file",
+"name": "2428_Rinko Shirokane_R5 By a Window Bathed in Soft Pink.txt"
 }
 ]
 },
@@ -15206,6 +15210,10 @@
 {
 "type": "file",
 "name": "2344_Toko Kirigaya_R5 Sparkling Through the Glass.txt"
+},
+{
+"type": "file",
+"name": "2423_Toko Kirigaya_R5 Courage For You.txt"
 }
 ]
 },
@@ -15336,6 +15344,10 @@
 {
 "type": "file",
 "name": "2354_Nanami Hiromachi_R5 Hand in Hand.txt"
+},
+{
+"type": "file",
+"name": "2424_Nanami Hiromachi_R5 The Colors That Guide Me.txt"
 }
 ]
 },
@@ -15588,6 +15600,10 @@
 {
 "type": "file",
 "name": "2387_Rui Yashio_R5 Silently Falling Snow.txt"
+},
+{
+"type": "file",
+"name": "2427_Rui Yashio_R4 A Heart Seen Through.txt"
 }
 ]
 },
@@ -15702,6 +15718,10 @@
 {
 "type": "file",
 "name": "2376_Rei Wakana_R5 RUNAWAY STAR.txt"
+},
+{
+"type": "file",
+"name": "2429_Rei Wakana_R5 Sakura Pink That Fills The View.txt"
 }
 ]
 },
@@ -28102,6 +28122,40 @@
 {
 "type": "file",
 "name": "event325-10 Ending：A new sound, resonating together.txt"
+}
+]
+},
+{
+"type": "dir",
+"name": "326 Liberamente, Into a World Beyond",
+"children": [
+{
+"type": "file",
+"name": "event326-01 Opening：My Color.txt"
+},
+{
+"type": "file",
+"name": "event326-02 Chapter 1：A Bewildered Heart.txt"
+},
+{
+"type": "file",
+"name": "event326-03 Chapter 2：Standing Still.txt"
+},
+{
+"type": "file",
+"name": "event326-04 Chapter 3：A Step I Can't Take.txt"
+},
+{
+"type": "file",
+"name": "event326-05 Chapter 4：Putting My Feelings on the Brush.txt"
+},
+{
+"type": "file",
+"name": "event326-06 Chapter 5：The Courage to Give a Push.txt"
+},
+{
+"type": "file",
+"name": "event326-07 Ending：Everyone's Colors.txt"
 }
 ]
 }
