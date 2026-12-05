@@ -13572,6 +13572,10 @@
 {
 "type": "file",
 "name": "2451_丸山彩_R4 實吃！在地美食.txt"
+},
+{
+"type": "file",
+"name": "2486_丸山彩_R5 在最近的地方.txt"
 }
 ]
 },
@@ -14056,6 +14060,10 @@
 {
 "type": "file",
 "name": "2431_白鷺千聖_R5 遺落之物.txt"
+},
+{
+"type": "file",
+"name": "2487_白鷺千聖_R5 歡喜之輪.txt"
 }
 ]
 },
@@ -14544,6 +14552,10 @@
 {
 "type": "file",
 "name": "2447_若宮伊芙_R5 加上 Hashtag.txt"
+},
+{
+"type": "file",
+"name": "2490_若宮伊芙_R4 眺望杜之都.txt"
 }
 ]
 },
@@ -29312,6 +29324,40 @@
 {
 "type": "file",
 "name": "event336-07 結尾：在脫下用來戰鬥的制服之前.txt"
+}
+]
+},
+{
+"type": "dir",
+"name": "337 純白的頁面、紡織而出的色彩",
+"children": [
+{
+"type": "file",
+"name": "event337-01 開場：翻開『夢想筆記本』.txt"
+},
+{
+"type": "file",
+"name": "event337-02 第１話：即將到來的巡演最終場！.txt"
+},
+{
+"type": "file",
+"name": "event337-03 第２話：抵達的地方.txt"
+},
+{
+"type": "file",
+"name": "event337-04 第３話：『DREAM ROAD』.txt"
+},
+{
+"type": "file",
+"name": "event337-05 第４話：然後『夢想』實現了.txt"
+},
+{
+"type": "file",
+"name": "event337-06 第５話：在雨後的天空中.txt"
+},
+{
+"type": "file",
+"name": "event337-07 結尾：我的『夢想之後的夢想』.txt"
 }
 ]
 }

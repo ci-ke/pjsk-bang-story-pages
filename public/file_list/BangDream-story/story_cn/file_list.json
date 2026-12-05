@@ -12622,6 +12622,10 @@
 {
 "type": "file",
 "name": "2352_弦卷心_R4 委托蜂拥而至！.txt"
+},
+{
+"type": "file",
+"name": "2456_弦卷心_R4 为比赛做准备！.txt"
 }
 ]
 },
@@ -13078,6 +13082,10 @@
 {
 "type": "file",
 "name": "2412_北泽育美_R4 好多点心！.txt"
+},
+{
+"type": "file",
+"name": "2452_北泽育美_R5 成为万能便利屋！.txt"
 }
 ]
 },
@@ -13554,6 +13562,10 @@
 {
 "type": "file",
 "name": "2409_米歇尔_R5 极致的放松.txt"
+},
+{
+"type": "file",
+"name": "2453_米歇尔_R5 两人份的哭脸.txt"
 }
 ]
 },
@@ -29404,6 +29416,40 @@
 {
 "type": "file",
 "name": "event330-07 终章：为了传达给每个人！.txt"
+}
+]
+},
+{
+"type": "dir",
+"name": "331 Hello Smile♡万能便利屋★",
+"children": [
+{
+"type": "file",
+"name": "event331-01 序章：来开万事屋吧！.txt"
+},
+{
+"type": "file",
+"name": "event331-02 第１话：请问有什么烦恼吗.txt"
+},
+{
+"type": "file",
+"name": "event331-03 第２话：找不到的球.txt"
+},
+{
+"type": "file",
+"name": "event331-04 第３话：真正的心意.txt"
+},
+{
+"type": "file",
+"name": "event331-05 第４话：为了不让你感到寂寞.txt"
+},
+{
+"type": "file",
+"name": "event331-06 第５话：『万事屋』.txt"
+},
+{
+"type": "file",
+"name": "event331-07 终章：带着最棒的笑容.txt"
 }
 ]
 }
