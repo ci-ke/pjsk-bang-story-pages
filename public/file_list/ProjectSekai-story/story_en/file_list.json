@@ -749,6 +749,10 @@
 },
 {
 "type": "file",
+"name": "talk_event_189.txt"
+},
+{
+"type": "file",
 "name": "talk_grade1.txt"
 },
 {
@@ -960,6 +964,10 @@
 {
 "type": "file",
 "name": "1290_Ichika Hoshino_R4 Words We Weave For You (event_188).txt"
+},
+{
+"type": "file",
+"name": "1299_Ichika Hoshino_R2 An Enticing VR Concert (event_189).txt"
 }
 ]
 },
@@ -2492,6 +2500,10 @@
 {
 "type": "file",
 "name": "1285_Kohane Azusawa_R4 Diligent Preparation (event_187).txt"
+},
+{
+"type": "file",
+"name": "1296_Kohane Azusawa_R4 A Thrilling Chase (event_189).txt"
 }
 ]
 },
@@ -3442,6 +3454,10 @@
 {
 "type": "file",
 "name": "1280_Emu Otori_R4 Happy Happy Hostess (event_185).txt"
+},
+{
+"type": "file",
+"name": "1298_Emu Otori_R3 Fun Sweet Friend! (event_189).txt"
 }
 ]
 },
@@ -4186,6 +4202,10 @@
 {
 "type": "file",
 "name": "1276_Mafuyu Asahina_R2 Responding To An All-Nighter (event_184).txt"
+},
+{
+"type": "file",
+"name": "1295_Mafuyu Asahina_R4 A Memory In My Hand (event_189).txt"
 }
 ]
 },
@@ -5378,6 +5398,10 @@
 {
 "type": "file",
 "name": "1292_Megurine Luka (Ln)_R3 With You While You Doubt (event_188).txt"
+},
+{
+"type": "file",
+"name": "1297_Megurine Luka (N25)_R4 Amusement Foreseen (event_189).txt"
 }
 ]
 },
@@ -12976,6 +13000,44 @@
 "name": "188-08 This Feeling I've Noticed.txt"
 }
 ]
+},
+{
+"type": "dir",
+"name": "189 Finding the True Ending, Together (Mix_Mafuyu Asahina)",
+"children": [
+{
+"type": "file",
+"name": "189-01 An Everyday Scene.txt"
+},
+{
+"type": "file",
+"name": "189-02 An Unexpected Invitation.txt"
+},
+{
+"type": "file",
+"name": "189-03 Into the Future.txt"
+},
+{
+"type": "file",
+"name": "189-04 You Deserve Kindness Too.txt"
+},
+{
+"type": "file",
+"name": "189-05 A Sudden Visitor.txt"
+},
+{
+"type": "file",
+"name": "189-06 Adventure Into the Unknown.txt"
+},
+{
+"type": "file",
+"name": "189-07 Choosing the Right Path.txt"
+},
+{
+"type": "file",
+"name": "189-08 Shared Feelings.txt"
+}
+]
 }
 ]
 },
@@ -15594,6 +15656,10 @@
 {
 "type": "file",
 "name": "439 Shizuku's Birthday Show 2026.txt"
+},
+{
+"type": "file",
+"name": "440 Finding the True Ending, Together After Show (event_189).txt"
 }
 ]
 }

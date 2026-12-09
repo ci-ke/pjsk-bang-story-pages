@@ -753,6 +753,10 @@
 },
 {
 "type": "file",
+"name": "talk_event_189.txt"
+},
+{
+"type": "file",
 "name": "talk_grade1.txt"
 },
 {
@@ -964,6 +968,10 @@
 {
 "type": "file",
 "name": "1290_星乃一歌_R4 為「你」編織的話語 (event_188).txt"
+},
+{
+"type": "file",
+"name": "1299_星乃一歌_R2 令人在意的VR LIVE (event_189).txt"
 }
 ]
 },
@@ -2496,6 +2504,10 @@
 {
 "type": "file",
 "name": "1285_小豆澤心羽_R4 事前準備要萬無一失 (event_187).txt"
+},
+{
+"type": "file",
+"name": "1296_小豆澤心羽_R4 驚險刺激的你追我跑 (event_189).txt"
 }
 ]
 },
@@ -3454,6 +3466,10 @@
 {
 "type": "file",
 "name": "1280_鳳笑夢_R4 Happy Happy Happy的盛情款待 (event_185).txt"
+},
+{
+"type": "file",
+"name": "1298_鳳笑夢_R3 甜蜜又快樂的朋友！ (event_189).txt"
 }
 ]
 },
@@ -4206,6 +4222,10 @@
 {
 "type": "file",
 "name": "1276_朝比奈真冬_R2 擔心你熬夜 (event_184).txt"
+},
+{
+"type": "file",
+"name": "1295_朝比奈真冬_R4 拾起回憶 (event_189).txt"
 }
 ]
 },
@@ -5402,6 +5422,10 @@
 {
 "type": "file",
 "name": "1292_巡音流歌 (Ln)_R3 在低垂著眼的你身旁 (event_188).txt"
+},
+{
+"type": "file",
+"name": "1297_巡音流歌 (N25)_R4 令人雀躍的預感 (event_189).txt"
 }
 ]
 },
@@ -13038,6 +13062,44 @@
 "name": "188-08 察覺到的心意是.txt"
 }
 ]
+},
+{
+"type": "dir",
+"name": "189 攜手，奔赴圓滿路線 (Mix_朝比奈真冬)",
+"children": [
+{
+"type": "file",
+"name": "189-01 跟平常一樣的情景.txt"
+},
+{
+"type": "file",
+"name": "189-02 意料之外的邀請.txt"
+},
+{
+"type": "file",
+"name": "189-03 進入近未來.txt"
+},
+{
+"type": "file",
+"name": "189-04 也為溫柔的你.txt"
+},
+{
+"type": "file",
+"name": "189-05 突然的來訪者.txt"
+},
+{
+"type": "file",
+"name": "189-06 未知的冒險.txt"
+},
+{
+"type": "file",
+"name": "189-07 所選擇的道路是.txt"
+},
+{
+"type": "file",
+"name": "189-08 相同的心意.txt"
+}
+]
 }
 ]
 },
@@ -15608,6 +15670,10 @@
 {
 "type": "file",
 "name": "439 HAPPY BIRTHDAY LIVE 雫 2026.txt"
+},
+{
+"type": "file",
+"name": "440 攜手，奔赴圓滿路線 AFTER LIVE (event_189).txt"
 }
 ]
 }
