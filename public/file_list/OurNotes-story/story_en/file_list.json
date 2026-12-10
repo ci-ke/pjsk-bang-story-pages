@@ -820,6 +820,48 @@
 "name": "another-11-02 Where the Journey Ends.txt"
 }
 ]
+},
+{
+"type": "dir",
+"name": "13 MyGO!!!!!：The Lost Ones on Christmas Night",
+"children": [
+{
+"type": "file",
+"name": "13-01 Christmas Live...？.txt"
+},
+{
+"type": "file",
+"name": "13-02 What Makes It Special.txt"
+},
+{
+"type": "file",
+"name": "13-03 Better to Try Than Worry.txt"
+},
+{
+"type": "file",
+"name": "13-04 I Don't Get It.txt"
+},
+{
+"type": "file",
+"name": "13-05 Christmas Party in....txt"
+},
+{
+"type": "file",
+"name": "13-06 In My Own Way.txt"
+},
+{
+"type": "file",
+"name": "13-07 For Now.txt"
+},
+{
+"type": "file",
+"name": "another-13-01 If Pushing Doesn't Work...？.txt"
+},
+{
+"type": "file",
+"name": "another-13-02 After Christmas.txt"
+}
+]
 }
 ]
 },
@@ -3236,6 +3278,10 @@
 {
 "type": "file",
 "name": "33-04 2026 Birthday：Tomori Takamatsu (11／22).txt"
+},
+{
+"type": "file",
+"name": "33-05 2026 Birthday：Nagi Kotohira (12／10).txt"
 }
 ]
 }

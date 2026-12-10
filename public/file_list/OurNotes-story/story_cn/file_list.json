@@ -820,6 +820,48 @@
 "name": "another-11-02 前行之路的尽头.txt"
 }
 ]
+},
+{
+"type": "dir",
+"name": "13 MyGO!!!!!：圣夜华灯下，迷途的孩子们",
+"children": [
+{
+"type": "file",
+"name": "13-01 圣诞演出……？.txt"
+},
+{
+"type": "file",
+"name": "13-02 那份气息，究竟是.txt"
+},
+{
+"type": "file",
+"name": "13-03 比起纠结.txt"
+},
+{
+"type": "file",
+"name": "13-04 不明白.txt"
+},
+{
+"type": "file",
+"name": "13-05 圣诞派对在…….txt"
+},
+{
+"type": "file",
+"name": "13-06 以我的方式.txt"
+},
+{
+"type": "file",
+"name": "13-07 哪怕现在还.txt"
+},
+{
+"type": "file",
+"name": "another-13-01 死缠烂打不行的话……？.txt"
+},
+{
+"type": "file",
+"name": "another-13-02 圣诞节之后.txt"
+}
+]
 }
 ]
 },
@@ -3236,6 +3278,10 @@
 {
 "type": "file",
 "name": "33-04 26年生日：高松灯(11／22).txt"
+},
+{
+"type": "file",
+"name": "33-05 26年生日：琴平凪(12／10).txt"
 }
 ]
 }

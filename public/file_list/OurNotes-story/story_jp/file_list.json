@@ -820,6 +820,48 @@
 "name": "another-11-02 歩みの果ては.txt"
 }
 ]
+},
+{
+"type": "dir",
+"name": "13 MyGO!!!!!：聖なる灯の下、迷い子たちは",
+"children": [
+{
+"type": "file",
+"name": "13-01 クリスマスライブ……？.txt"
+},
+{
+"type": "file",
+"name": "13-02 らしさ、とは.txt"
+},
+{
+"type": "file",
+"name": "13-03 案ずるより.txt"
+},
+{
+"type": "file",
+"name": "13-04 わからない.txt"
+},
+{
+"type": "file",
+"name": "13-05 クリスマスパーティin…….txt"
+},
+{
+"type": "file",
+"name": "13-06 私なりの.txt"
+},
+{
+"type": "file",
+"name": "13-07 今はまだ.txt"
+},
+{
+"type": "file",
+"name": "another-13-01 押してダメなら……？.txt"
+},
+{
+"type": "file",
+"name": "another-13-02 クリスマスのあとに.txt"
+}
+]
 }
 ]
 },
@@ -3236,6 +3278,10 @@
 {
 "type": "file",
 "name": "33-04 26年誕生日：高松 燈(11／22).txt"
+},
+{
+"type": "file",
+"name": "33-05 26年誕生日：琴平 凪(12／10).txt"
 }
 ]
 }
