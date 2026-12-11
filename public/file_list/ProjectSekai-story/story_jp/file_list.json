@@ -897,6 +897,10 @@
 },
 {
 "type": "file",
+"name": "talk_event_229.txt"
+},
+{
+"type": "file",
 "name": "talk_grade1.txt"
 },
 {
@@ -3820,6 +3824,10 @@
 {
 "type": "file",
 "name": "1410_天馬司_R4 身を焦がす混沌 (event_208).txt"
+},
+{
+"type": "file",
+"name": "1508_天馬司_R4 発声練習は元気よく！ (event_229).txt"
 }
 ]
 },
@@ -4046,6 +4054,10 @@
 {
 "type": "file",
 "name": "1471_鳳えむ_R4 全力いんぐりっしゅ！ (event_217).txt"
+},
+{
+"type": "file",
+"name": "1511_鳳えむ_R2 奇跡の結晶を探して (event_229).txt"
 }
 ]
 },
@@ -4264,6 +4276,10 @@
 {
 "type": "file",
 "name": "1470_草薙寧々_R4 憧れを焼き付けて (event_217).txt"
+},
+{
+"type": "file",
+"name": "1510_草薙寧々_R3 小さな違和感 (event_229).txt"
 }
 ]
 },
@@ -4486,6 +4502,10 @@
 {
 "type": "file",
 "name": "1479_神代類_R4 笑顔を生み出す仕掛け (event_219).txt"
+},
+{
+"type": "file",
+"name": "1507_神代類_R4 抗えない引力 (event_229).txt"
 }
 ]
 },
@@ -6762,6 +6782,10 @@
 {
 "type": "file",
 "name": "1454_KAITO (WxS)_R4 はやる想いをスプーンに乗せて (event_215).txt"
+},
+{
+"type": "file",
+"name": "1509_KAITO (WxS)_R4 寄り添うという覚悟 (event_229).txt"
 }
 ]
 }
@@ -15638,6 +15662,44 @@
 {
 "type": "file",
 "name": "228-08 この火で世界を.txt"
+}
+]
+},
+{
+"type": "dir",
+"name": "229 Grotesque in the Mirror (WxS_神代類)",
+"children": [
+{
+"type": "file",
+"name": "229-01 新たな舞台へ.txt"
+},
+{
+"type": "file",
+"name": "229-02 彼の誘い.txt"
+},
+{
+"type": "file",
+"name": "229-03 異様.txt"
+},
+{
+"type": "file",
+"name": "229-04 削る者達.txt"
+},
+{
+"type": "file",
+"name": "229-05 橋を避けて.txt"
+},
+{
+"type": "file",
+"name": "229-06 僕の本質.txt"
+},
+{
+"type": "file",
+"name": "229-07 進むためには.txt"
+},
+{
+"type": "file",
+"name": "229-08 せめぎあう想い.txt"
 }
 ]
 }
