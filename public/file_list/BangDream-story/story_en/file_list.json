@@ -11888,6 +11888,10 @@
 {
 "type": "file",
 "name": "2348_Kaoru Seta_R5 A Fleeting Feast Begins.txt"
+},
+{
+"type": "file",
+"name": "2430_Kaoru Seta_R5 A Once-in-a-Lifetime Revolution.txt"
 }
 ]
 },
@@ -12344,6 +12348,10 @@
 {
 "type": "file",
 "name": "2408_Kanon Matsubara_R5 A Cozy Space.txt"
+},
+{
+"type": "file",
+"name": "2434_Kanon Matsubara_R4 A Smiling Warmth.txt"
 }
 ]
 },
@@ -13308,6 +13316,10 @@
 {
 "type": "file",
 "name": "2403_Chisato Shirasagi_R5 My Feelings.txt"
+},
+{
+"type": "file",
+"name": "2431_Chisato Shirasagi_R5 What I Dropped.txt"
 }
 ]
 },
@@ -28156,6 +28168,40 @@
 {
 "type": "file",
 "name": "event326-07 Ending：Everyone's Colors.txt"
+}
+]
+},
+{
+"type": "dir",
+"name": "327 Standby at the Break of Dawn",
+"children": [
+{
+"type": "file",
+"name": "event327-01 Opening：The Day I Saw the Light.txt"
+},
+{
+"type": "file",
+"name": "event327-02 Chapter 1：The Shape of Resolve.txt"
+},
+{
+"type": "file",
+"name": "event327-03 Chapter 2：A Pas de Deux in the Park.txt"
+},
+{
+"type": "file",
+"name": "event327-04 Chapter 3：Those Who Watch Over.txt"
+},
+{
+"type": "file",
+"name": "event327-05 Chapter 4：New Face. New Name. Same Heart..txt"
+},
+{
+"type": "file",
+"name": "event327-06 Chapter 5：Seething.txt"
+},
+{
+"type": "file",
+"name": "event327-07 Ending：Dawns Yet Unnamed.txt"
 }
 ]
 }
