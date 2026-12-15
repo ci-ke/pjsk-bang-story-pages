@@ -10552,6 +10552,10 @@
 {
 "type": "file",
 "name": "2392_花园多惠_R4 秘密作战会议.txt"
+},
+{
+"type": "file",
+"name": "2458_花园多惠_R5 热血排练.txt"
 }
 ]
 },
@@ -10964,6 +10968,10 @@
 {
 "type": "file",
 "name": "2414_山吹沙绫_R5 这就是我的声音！.txt"
+},
+{
+"type": "file",
+"name": "2457_山吹沙绫_R5 那时的温暖.txt"
 }
 ]
 },
@@ -11218,6 +11226,10 @@
 {
 "type": "file",
 "name": "2389_市谷有咲_R5 双重♡风味.txt"
+},
+{
+"type": "file",
+"name": "2461_市谷有咲_R4 向着100%前进.txt"
 }
 ]
 },
@@ -15740,6 +15752,10 @@
 {
 "type": "file",
 "name": "2420_宇田川亚子_R4 沉浸于深渊般的旋律中…….txt"
+},
+{
+"type": "file",
+"name": "2462_宇田川亚子_R5 NEAR FUTURE.txt"
 }
 ]
 },
@@ -16372,6 +16388,10 @@
 {
 "type": "file",
 "name": "2424_广町七深_R5 指引我的色彩.txt"
+},
+{
+"type": "file",
+"name": "2463_广町七深_R5 泡沫之梦.txt"
 }
 ]
 },
@@ -29450,6 +29470,40 @@
 {
 "type": "file",
 "name": "event331-07 终章：带着最棒的笑容.txt"
+}
+]
+},
+{
+"type": "dir",
+"name": "332 此后亦将迎来的清晨",
+"children": [
+{
+"type": "file",
+"name": "event332-01 序章：亲手打造的六月婚礼.txt"
+},
+{
+"type": "file",
+"name": "event332-02 第１话：看见星星的那一天.txt"
+},
+{
+"type": "file",
+"name": "event332-03 第２话：想做的事，还有很多.txt"
+},
+{
+"type": "file",
+"name": "event332-04 第３话：我坦率的心情.txt"
+},
+{
+"type": "file",
+"name": "event332-05 第４话：细细品味幸福.txt"
+},
+{
+"type": "file",
+"name": "event332-06 第５话：仿佛是一个奇迹.txt"
+},
+{
+"type": "file",
+"name": "event332-07 终章：刚出炉的面包香气.txt"
 }
 ]
 }
