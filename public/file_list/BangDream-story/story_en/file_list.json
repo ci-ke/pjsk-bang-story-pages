@@ -10536,6 +10536,10 @@
 {
 "type": "file",
 "name": "2385_Ran Mitake_R4 Decorating with All Our Heart.txt"
+},
+{
+"type": "file",
+"name": "2435_Ran Mitake_R5 Locking Pinkies.txt"
 }
 ]
 },
@@ -10754,6 +10758,10 @@
 {
 "type": "file",
 "name": "2382_Moca Aoba_R5 Savor Our Labor of Love~♪.txt"
+},
+{
+"type": "file",
+"name": "2439_Moca Aoba_R4 A Serious Critique？.txt"
 }
 ]
 },
@@ -10992,6 +11000,10 @@
 {
 "type": "file",
 "name": "2284_Himari Uehara_R4 A Favorite Routine？.txt"
+},
+{
+"type": "file",
+"name": "2436_Himari Uehara_R5 A Promise at Dusk.txt"
 }
 ]
 },
@@ -28202,6 +28214,40 @@
 {
 "type": "file",
 "name": "event327-07 Ending：Dawns Yet Unnamed.txt"
+}
+]
+},
+{
+"type": "dir",
+"name": "328 Budding Feelings Shared in the Sunset",
+"children": [
+{
+"type": "file",
+"name": "event328-01 Opening：A Troubling Choice.txt"
+},
+{
+"type": "file",
+"name": "event328-02 Chapter 1：On to the Fes!.txt"
+},
+{
+"type": "file",
+"name": "event328-03 Chapter 2：Behind the Fulfillment.txt"
+},
+{
+"type": "file",
+"name": "event328-04 Chapter 3：A Quietly Swelling Heart.txt"
+},
+{
+"type": "file",
+"name": "event328-05 Chapter 4：I Want the Truth!.txt"
+},
+{
+"type": "file",
+"name": "event328-06 Chapter 5：What Ran Wants.txt"
+},
+{
+"type": "file",
+"name": "event328-07 Ending：All Together Now.txt"
 }
 ]
 }

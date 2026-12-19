@@ -16684,6 +16684,10 @@
 {
 "type": "file",
 "name": "2480_LOCK_R5 僅屬於我們的泳池.txt"
+},
+{
+"type": "file",
+"name": "2502_LOCK_R4 魅惑的異國風情.txt"
 }
 ]
 },
@@ -16810,6 +16814,10 @@
 {
 "type": "file",
 "name": "2419_MASKING_R4 狂犬的困惑.txt"
+},
+{
+"type": "file",
+"name": "2498_MASKING_R5 來幹一場吧.txt"
 }
 ]
 },
@@ -16924,6 +16932,10 @@
 {
 "type": "file",
 "name": "2444_PAREO_R4 也讓我們加入吧～！.txt"
+},
+{
+"type": "file",
+"name": "2499_PAREO_R5 最近卻也最遙遠的人.txt"
 }
 ]
 },
@@ -29412,6 +29424,40 @@
 {
 "type": "file",
 "name": "event338-07 結尾：成為獨當一面的駕駛！.txt"
+}
+]
+},
+{
+"type": "dir",
+"name": "339 parallel in the mirror",
+"children": [
+{
+"type": "file",
+"name": "event339-01 開場：約５５００公里的彼方.txt"
+},
+{
+"type": "file",
+"name": "event339-02 第１話：致約３００公尺外的你.txt"
+},
+{
+"type": "file",
+"name": "event339-03 第２話：歡迎來到新加坡！.txt"
+},
+{
+"type": "file",
+"name": "event339-04 第３話：Pareo in the mirror.txt"
+},
+{
+"type": "file",
+"name": "event339-05 第４話：Steady lah！.txt"
+},
+{
+"type": "file",
+"name": "event339-06 第５話：致鏡中的我.txt"
+},
+{
+"type": "file",
+"name": "event339-07 結尾：於是兩人回到了家.txt"
 }
 ]
 }

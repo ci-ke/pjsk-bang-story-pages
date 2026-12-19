@@ -11058,6 +11058,10 @@
 {
 "type": "file",
 "name": "2520_牛込りみ_R5 あたたかな手のひら.txt"
+},
+{
+"type": "file",
+"name": "2580_牛込りみ_R4 お菓子の楽園.txt"
 }
 ]
 },
@@ -11268,6 +11272,10 @@
 {
 "type": "file",
 "name": "2524_山吹沙綾_R4 特大エール！.txt"
+},
+{
+"type": "file",
+"name": "2577_山吹沙綾_R5 夕陽にきらめくお守り.txt"
 }
 ]
 },
@@ -11530,6 +11538,10 @@
 {
 "type": "file",
 "name": "2496_市ヶ谷有咲_R5 夏、氷が溶けるまで.txt"
+},
+{
+"type": "file",
+"name": "2576_市ヶ谷有咲_R5 ５人で１つ.txt"
 }
 ]
 },
@@ -30670,6 +30682,40 @@
 {
 "type": "file",
 "name": "event351-07 エンディング：まっしろなページ.txt"
+}
+]
+},
+{
+"type": "dir",
+"name": "352 Stars in my heart",
+"children": [
+{
+"type": "file",
+"name": "event352-01 オープニング：ちょっと特別なこと.txt"
+},
+{
+"type": "file",
+"name": "event352-02 第１話：さみしさを吹き飛ばせ！.txt"
+},
+{
+"type": "file",
+"name": "event352-03 第２話：歴史ゆかしい城下町.txt"
+},
+{
+"type": "file",
+"name": "event352-04 第３話：挑戦！　うさぎちゃんパンケーキ.txt"
+},
+{
+"type": "file",
+"name": "event352-05 第４話：上の空の理由は.txt"
+},
+{
+"type": "file",
+"name": "event352-06 第５話：星のキーホルダー.txt"
+},
+{
+"type": "file",
+"name": "event352-07 エンディング：色褪せぬ日々.txt"
 }
 ]
 }
