@@ -823,6 +823,48 @@
 },
 {
 "type": "dir",
+"name": "12 一家Dumb Rock!：Hangry 野心 Session!!",
+"children": [
+{
+"type": "file",
+"name": "12-01 嵐の予感！？.txt"
+},
+{
+"type": "file",
+"name": "12-02 やめてやります！！.txt"
+},
+{
+"type": "file",
+"name": "12-03 仲直りしようよ！！.txt"
+},
+{
+"type": "file",
+"name": "12-04 それぞれの理由！！.txt"
+},
+{
+"type": "file",
+"name": "12-05 ちえりにぴったり！！.txt"
+},
+{
+"type": "file",
+"name": "12-06 『可哀想なエリ』.txt"
+},
+{
+"type": "file",
+"name": "12-07 ハングリー・チェリ！！.txt"
+},
+{
+"type": "file",
+"name": "another-12-01 もどかしい！！.txt"
+},
+{
+"type": "file",
+"name": "another-12-02 届かなくなる前に！！.txt"
+}
+]
+},
+{
+"type": "dir",
 "name": "13 MyGO!!!!!：聖なる灯の下、迷い子たちは",
 "children": [
 {
