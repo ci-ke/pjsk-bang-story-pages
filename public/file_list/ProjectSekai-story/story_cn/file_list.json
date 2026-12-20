@@ -757,6 +757,10 @@
 },
 {
 "type": "file",
+"name": "talk_event_190.txt"
+},
+{
+"type": "file",
 "name": "talk_grade1.txt"
 },
 {
@@ -1748,6 +1752,10 @@
 {
 "type": "file",
 "name": "1269_花里实乃理_R3 拼尽全力的训练！ (event_183).txt"
+},
+{
+"type": "file",
+"name": "1304_花里实乃理_R2 期望再会的日子 (event_190).txt"
 }
 ]
 },
@@ -1942,6 +1950,10 @@
 {
 "type": "file",
 "name": "1270_桐谷遥_R2 联合热身 (event_183).txt"
+},
+{
+"type": "file",
+"name": "1300_桐谷遥_R4 满怀热情的坚定内心 (event_190).txt"
 }
 ]
 },
@@ -2132,6 +2144,10 @@
 {
 "type": "file",
 "name": "1267_桃井爱莉_R4 用冰冰凉恶作剧！ (event_183).txt"
+},
+{
+"type": "file",
+"name": "1301_桃井爱莉_R4 逆境也会化为力量！ (event_190).txt"
 }
 ]
 },
@@ -2318,6 +2334,10 @@
 {
 "type": "file",
 "name": "1294_日野森雫_RB Happy Birthday！！2026.txt"
+},
+{
+"type": "file",
+"name": "1303_日野森雫_R3 等待多时的瞬间 (event_190).txt"
 }
 ]
 },
@@ -5228,6 +5248,10 @@
 {
 "type": "file",
 "name": "1287_镜音连 (VBS)_R3 用笑容打气 (event_187).txt"
+},
+{
+"type": "file",
+"name": "1302_镜音连 (MMJ)_R4 舞台的知者 (event_190).txt"
 }
 ]
 },
@@ -13100,6 +13124,44 @@
 "name": "189-08 交织的心愿.txt"
 }
 ]
+},
+{
+"type": "dir",
+"name": "190 这则故事承载着希望 (MMJ_桐谷遥)",
+"children": [
+{
+"type": "file",
+"name": "190-01 最后的LUMINA时间.txt"
+},
+{
+"type": "file",
+"name": "190-02 寄托的深意.txt"
+},
+{
+"type": "file",
+"name": "190-03 为了不断努力的大家.txt"
+},
+{
+"type": "file",
+"name": "190-04 作战会议！.txt"
+},
+{
+"type": "file",
+"name": "190-05 俯瞰.txt"
+},
+{
+"type": "file",
+"name": "190-06 与之相对的是.txt"
+},
+{
+"type": "file",
+"name": "190-07 予你希望的故事.txt"
+},
+{
+"type": "file",
+"name": "190-08 岔路.txt"
+}
+]
 }
 ]
 },
@@ -15746,6 +15808,10 @@
 {
 "type": "file",
 "name": "440 携手，奔赴圆满路线 后日谈·演唱会 (event_189).txt"
+},
+{
+"type": "file",
+"name": "441 这则故事承载着希望 后日谈·演唱会 (event_190).txt"
 }
 ]
 }
