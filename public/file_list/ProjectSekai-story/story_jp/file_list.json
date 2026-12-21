@@ -5874,6 +5874,10 @@
 {
 "type": "file",
 "name": "1504_鏡音リン (VBS)_R3 こぼれた安堵 (event_228).txt"
+},
+{
+"type": "file",
+"name": "1512_鏡音リン_RB Happy Anniversary！！2026.txt"
 }
 ]
 },
@@ -6104,6 +6108,10 @@
 {
 "type": "file",
 "name": "1474_鏡音レン (WxS)_R2 アメリカンサイズは夢いっぱい？ (event_217).txt"
+},
+{
+"type": "file",
+"name": "1513_鏡音レン_RB Happy Anniversary！！2026.txt"
 }
 ]
 },
@@ -15702,6 +15710,92 @@
 "name": "229-08 せめぎあう想い.txt"
 }
 ]
+},
+{
+"type": "dir",
+"name": "230 25時、ナイトコードで。 Memories",
+"children": [
+{
+"type": "file",
+"name": "230-01 25時、ナイトコードで。  Memories 1.txt"
+},
+{
+"type": "file",
+"name": "230-02 25時、ナイトコードで。  Memories 2.txt"
+},
+{
+"type": "file",
+"name": "230-03 25時、ナイトコードで。  Memories 3.txt"
+},
+{
+"type": "file",
+"name": "230-04 25時、ナイトコードで。  Memories 4.txt"
+},
+{
+"type": "file",
+"name": "230-05 25時、ナイトコードで。  Memories 5.txt"
+},
+{
+"type": "file",
+"name": "230-06 25時、ナイトコードで。  Memories 6.txt"
+},
+{
+"type": "file",
+"name": "230-07 25時、ナイトコードで。  Memories 7.txt"
+},
+{
+"type": "file",
+"name": "230-08 25時、ナイトコードで。  Memories 8.txt"
+},
+{
+"type": "file",
+"name": "230-09 25時、ナイトコードで。  Memories 9.txt"
+},
+{
+"type": "file",
+"name": "230-10 25時、ナイトコードで。  Memories 10.txt"
+},
+{
+"type": "file",
+"name": "230-11 25時、ナイトコードで。  Memories 11.txt"
+},
+{
+"type": "file",
+"name": "230-12 25時、ナイトコードで。  Memories 12.txt"
+},
+{
+"type": "file",
+"name": "230-13 25時、ナイトコードで。  Memories 13.txt"
+},
+{
+"type": "file",
+"name": "230-14 25時、ナイトコードで。  Memories 14.txt"
+},
+{
+"type": "file",
+"name": "230-15 25時、ナイトコードで。  Memories 15.txt"
+},
+{
+"type": "file",
+"name": "230-16 25時、ナイトコードで。  Memories 16.txt"
+},
+{
+"type": "file",
+"name": "230-17 25時、ナイトコードで。  Memories 17.txt"
+},
+{
+"type": "file",
+"name": "230-18 25時、ナイトコードで。  Memories 18.txt"
+},
+{
+"type": "file",
+"name": "230-19 25時、ナイトコードで。  Memories 19.txt"
+},
+{
+"type": "file",
+"name": "230-20 25時、ナイトコードで。  Memories 20.txt"
+}
+]
 }
 ]
 },
@@ -18784,6 +18878,14 @@
 {
 "type": "file",
 "name": "531 Grotesque in the Mirror アフターライブ (event_229).txt"
+},
+{
+"type": "file",
+"name": "532 HAPPY ANNIVERSARYライブ リン 2026.txt"
+},
+{
+"type": "file",
+"name": "533 HAPPY ANNIVERSARYライブ レン 2026.txt"
 }
 ]
 }
