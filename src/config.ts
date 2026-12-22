@@ -10,7 +10,7 @@ export const REPOS: Record<string, string> = {
 };
 
 // GitHub Raw 代理前缀
-export const PROXY_PREFIX = 'https://ghfast.top/';
+export const PROXY_PREFIX = 'https://ghproxy.io/';
 
 // 文件源码链接（文件页底部显示）
 export interface SourceLink {
