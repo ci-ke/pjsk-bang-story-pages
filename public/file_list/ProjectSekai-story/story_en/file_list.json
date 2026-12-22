@@ -753,6 +753,14 @@
 },
 {
 "type": "file",
+"name": "talk_event_190.txt"
+},
+{
+"type": "file",
+"name": "talk_event_191.txt"
+},
+{
+"type": "file",
 "name": "talk_grade1.txt"
 },
 {
@@ -1558,6 +1566,14 @@
 {
 "type": "file",
 "name": "1293_Shiho Hinomori_R2 I Suggest Soy Sauce Ramen (event_188).txt"
+},
+{
+"type": "file",
+"name": "1307_Shiho Hinomori_R4 Like This Sunlit Moment.txt"
+},
+{
+"type": "file",
+"name": "1314_Shiho Hinomori_RB Happy Birthday! 2027.txt"
 }
 ]
 },
@@ -1744,6 +1760,14 @@
 {
 "type": "file",
 "name": "1269_Minori Hanasato_R3 All-Out Training! (event_183).txt"
+},
+{
+"type": "file",
+"name": "1304_Minori Hanasato_R2 Until We Meet Again (event_190).txt"
+},
+{
+"type": "file",
+"name": "1309_Minori Hanasato_R4 A Heartfelt Dance (event_191).txt"
 }
 ]
 },
@@ -1938,6 +1962,10 @@
 {
 "type": "file",
 "name": "1270_Haruka Kiritani_R2 Joint Warm-Up (event_183).txt"
+},
+{
+"type": "file",
+"name": "1300_Haruka Kiritani_R4 An Unwavering Heart Lit With Passion (event_190).txt"
 }
 ]
 },
@@ -2128,6 +2156,10 @@
 {
 "type": "file",
 "name": "1267_Airi Momoi_R4 A Chilling Prank! (event_183).txt"
+},
+{
+"type": "file",
+"name": "1301_Airi Momoi_R4 Turning Adversity Into Power! (event_190).txt"
 }
 ]
 },
@@ -2314,6 +2346,10 @@
 {
 "type": "file",
 "name": "1294_Shizuku Hinomori_RB Happy Birthday! 2026.txt"
+},
+{
+"type": "file",
+"name": "1303_Shizuku Hinomori_R3 The Moment Has Come (event_190).txt"
 }
 ]
 },
@@ -2504,6 +2540,10 @@
 {
 "type": "file",
 "name": "1296_Kohane Azusawa_R4 A Thrilling Chase (event_189).txt"
+},
+{
+"type": "file",
+"name": "1313_Kohane Azusawa_R2 Ogre Memories (event_191).txt"
 }
 ]
 },
@@ -3078,6 +3118,10 @@
 {
 "type": "file",
 "name": "1288_Toya Aoyagi_R2 His Faith In Me (event_187).txt"
+},
+{
+"type": "file",
+"name": "1310_Toya Aoyagi_R4 A Challenging Storytelling Session (event_191).txt"
 }
 ]
 },
@@ -3264,6 +3308,10 @@
 {
 "type": "file",
 "name": "1282_Tsukasa Tenma_R3 To Help A Friend (event_185).txt"
+},
+{
+"type": "file",
+"name": "1312_Tsukasa Tenma_R3 A Long-Awaited Face-Off (event_191).txt"
 }
 ]
 },
@@ -3458,6 +3506,10 @@
 {
 "type": "file",
 "name": "1298_Emu Otori_R3 Fun Sweet Friend! (event_189).txt"
+},
+{
+"type": "file",
+"name": "1308_Emu Otori_R4 The Place Where I'll Return.txt"
 }
 ]
 },
@@ -5010,6 +5062,14 @@
 {
 "type": "file",
 "name": "1281_Kagamine Rin (WxS)_R4 A Little Guardian (event_185).txt"
+},
+{
+"type": "file",
+"name": "1305_Kagamine Rin_RB Happy Anniversary! 2026.txt"
+},
+{
+"type": "file",
+"name": "1311_Kagamine Rin (VBS)_R4 A Cheer For All Your Hard Work (event_191).txt"
 }
 ]
 },
@@ -5204,6 +5264,14 @@
 {
 "type": "file",
 "name": "1287_Kagamine Len (VBS)_R3 A Cheer And A Grin (event_187).txt"
+},
+{
+"type": "file",
+"name": "1302_Kagamine Len (MMJ)_R4 The Stage Expert (event_190).txt"
+},
+{
+"type": "file",
+"name": "1306_Kagamine Len_RB Happy Anniversary! 2026.txt"
 }
 ]
 },
@@ -13038,6 +13106,82 @@
 "name": "189-08 Shared Feelings.txt"
 }
 ]
+},
+{
+"type": "dir",
+"name": "190 This Story Continues With Hope (MMJ_Haruka Kiritani)",
+"children": [
+{
+"type": "file",
+"name": "190-01 The Final Lumina Time.txt"
+},
+{
+"type": "file",
+"name": "190-02 Imbued Intentions.txt"
+},
+{
+"type": "file",
+"name": "190-03 To Everyone Working Hard.txt"
+},
+{
+"type": "file",
+"name": "190-04 Strategy Meeting.txt"
+},
+{
+"type": "file",
+"name": "190-05 A Broader View.txt"
+},
+{
+"type": "file",
+"name": "190-06 Facing Off.txt"
+},
+{
+"type": "file",
+"name": "190-07 A Story of Hope.txt"
+},
+{
+"type": "file",
+"name": "190-08 Crossroads.txt"
+}
+]
+},
+{
+"type": "dir",
+"name": "191 A Prayer Dance for the New Year (Mix_Minori Hanasato)",
+"children": [
+{
+"type": "file",
+"name": "191-01 The Ogre Shrine.txt"
+},
+{
+"type": "file",
+"name": "191-02 Expanding Circle Of Cooperation.txt"
+},
+{
+"type": "file",
+"name": "191-03 Strength in Support.txt"
+},
+{
+"type": "file",
+"name": "191-04 Lively Preparations.txt"
+},
+{
+"type": "file",
+"name": "191-05 A Final Request.txt"
+},
+{
+"type": "file",
+"name": "191-06 Night of the Festival.txt"
+},
+{
+"type": "file",
+"name": "191-07 To Onihime.txt"
+},
+{
+"type": "file",
+"name": "191-08 Welcoming The New Year.txt"
+}
+]
 }
 ]
 },
@@ -15660,6 +15804,34 @@
 {
 "type": "file",
 "name": "440 Finding the True Ending, Together After Show (event_189).txt"
+},
+{
+"type": "file",
+"name": "441 This Story Continues With Hope After Show (event_190).txt"
+},
+{
+"type": "file",
+"name": "442 Rin's Anniversary Show 2026.txt"
+},
+{
+"type": "file",
+"name": "443 Len's Anniversary Show 2026.txt"
+},
+{
+"type": "file",
+"name": "444 Happy New Year 2027 Show Part 1.txt"
+},
+{
+"type": "file",
+"name": "445 A Prayer Dance for the New Year After Show (event_191).txt"
+},
+{
+"type": "file",
+"name": "446 Shiho's Birthday Show 2027.txt"
+},
+{
+"type": "file",
+"name": "447 Happy New Year 2027 Show Part 2.txt"
 }
 ]
 }
