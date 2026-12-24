@@ -29,7 +29,7 @@ export function Browser() {
     () => localStorage.getItem('wrapToggle') !== 'false',
   );
   const [proxyEnabled, setProxyEnabled] = useState(
-    () => localStorage.getItem('proxyToggle') !== 'false',
+    () => localStorage.getItem('proxyToggle') === 'true',
   );
   const [sortDesc, setSortDesc] = useState(
     () => localStorage.getItem('sortDesc') === 'true',
