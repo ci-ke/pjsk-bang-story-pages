@@ -15030,6 +15030,10 @@
 {
 "type": "file",
 "name": "2402_凑友希那_R4 起始之弦.txt"
+},
+{
+"type": "file",
+"name": "2464_凑友希那_R5 我们现在的音乐.txt"
 }
 ]
 },
@@ -15272,6 +15276,10 @@
 {
 "type": "file",
 "name": "2386_冰川纱夜_R5 乘着温暖的风.txt"
+},
+{
+"type": "file",
+"name": "2465_冰川纱夜_R5 我们现在的距离.txt"
 }
 ]
 },
@@ -15514,6 +15522,10 @@
 {
 "type": "file",
 "name": "2398_今井莉莎_R5 DEAR MY LIKE.txt"
+},
+{
+"type": "file",
+"name": "2468_今井莉莎_R4 约定之地.txt"
 }
 ]
 },
@@ -29504,6 +29516,40 @@
 {
 "type": "file",
 "name": "event332-07 终章：刚出炉的面包香气.txt"
+}
+]
+},
+{
+"type": "dir",
+"name": "333 深邃蔷薇的地平线",
+"children": [
+{
+"type": "file",
+"name": "event333-01 序章：无声的起居室.txt"
+},
+{
+"type": "file",
+"name": "event333-02 第１话：我们想要传递的是…….txt"
+},
+{
+"type": "file",
+"name": "event333-03 第２话：所谓Roselia.txt"
+},
+{
+"type": "file",
+"name": "event333-04 第３话：尝试、挫折，终究抵达.txt"
+},
+{
+"type": "file",
+"name": "event333-05 第４话：蔷薇藤蔓延伸的方向.txt"
+},
+{
+"type": "file",
+"name": "event333-06 第５话：we aRe.txt"
+},
+{
+"type": "file",
+"name": "event333-07 终章：奏响音乐的起居室.txt"
 }
 ]
 }
