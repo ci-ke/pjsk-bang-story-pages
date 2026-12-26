@@ -12364,6 +12364,10 @@
 {
 "type": "file",
 "name": "2434_Kanon Matsubara_R4 A Smiling Warmth.txt"
+},
+{
+"type": "file",
+"name": "2445_Kanon Matsubara_R5 Street-Corner Fashionista.txt"
 }
 ]
 },
@@ -15502,6 +15506,10 @@
 {
 "type": "file",
 "name": "2413_Tsukushi Futaba_R5 Feelings in Joined Hands.txt"
+},
+{
+"type": "file",
+"name": "2446_Tsukushi Futaba_R5 Smash Unleashed!.txt"
 }
 ]
 },
@@ -15868,6 +15876,10 @@
 {
 "type": "file",
 "name": "2292_Rokka Asahi_R5 Light in the Dark.txt"
+},
+{
+"type": "file",
+"name": "2440_Rokka Asahi_R5 A Straightforward “Love”.txt"
 }
 ]
 },
@@ -16104,6 +16116,10 @@
 {
 "type": "file",
 "name": "2359_Reona Nyubara_R5 For You, Who Never Stops Trying.txt"
+},
+{
+"type": "file",
+"name": "2444_Reona Nyubara_R4 Let Me Jo~in In!.txt"
 }
 ]
 },
@@ -16234,6 +16250,10 @@
 {
 "type": "file",
 "name": "2422_Chiyu Tamade_R5 How to Spend a Day Off Like This.txt"
+},
+{
+"type": "file",
+"name": "2441_Chiyu Tamade_R5 This Path.txt"
 }
 ]
 },
@@ -28248,6 +28268,40 @@
 {
 "type": "file",
 "name": "event328-07 Ending：All Together Now.txt"
+}
+]
+},
+{
+"type": "dir",
+"name": "329 Beyond my Imagination",
+"children": [
+{
+"type": "file",
+"name": "event329-01 Opening：Shine Bright, Shine Strong.txt"
+},
+{
+"type": "file",
+"name": "event329-02 Chapter 1：Prepping for the Trip!.txt"
+},
+{
+"type": "file",
+"name": "event329-03 Chapter 2：Producer.txt"
+},
+{
+"type": "file",
+"name": "event329-04 Chapter 3：RAISE A SUILEN’s Best.txt"
+},
+{
+"type": "file",
+"name": "event329-05 Chapter 4：The Miracle I Found.txt"
+},
+{
+"type": "file",
+"name": "event329-06 Chapter 5：The Music I Want to Make.txt"
+},
+{
+"type": "file",
+"name": "event329-07 Ending：Making Up My Mind.txt"
 }
 ]
 }
