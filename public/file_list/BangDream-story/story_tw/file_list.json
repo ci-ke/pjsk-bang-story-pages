@@ -11926,6 +11926,10 @@
 {
 "type": "file",
 "name": "2481_宇田川巴_R5 將這夕陽映於胸中.txt"
+},
+{
+"type": "file",
+"name": "2507_宇田川巴_R4 正在享受祭典！.txt"
 }
 ]
 },
@@ -15044,6 +15048,10 @@
 {
 "type": "file",
 "name": "2465_冰川紗夜_R5 現在我們的距離.txt"
+},
+{
+"type": "file",
+"name": "2503_冰川紗夜_R5 在華麗夜空之下.txt"
 }
 ]
 },
@@ -15896,6 +15904,10 @@
 {
 "type": "file",
 "name": "2469_倉田真白_R5 那就像是星空一般.txt"
+},
+{
+"type": "file",
+"name": "2504_倉田真白_R5 挑戰釣水球！.txt"
 }
 ]
 },
@@ -29458,6 +29470,40 @@
 {
 "type": "file",
 "name": "event339-07 結尾：於是兩人回到了家.txt"
+}
+]
+},
+{
+"type": "dir",
+"name": "340 夏末的失物",
+"children": [
+{
+"type": "file",
+"name": "event340-01 開場：夏日的遺落之物.txt"
+},
+{
+"type": "file",
+"name": "event340-02 第１話：讀書會，開始！.txt"
+},
+{
+"type": "file",
+"name": "event340-03 第２話：閃耀的一頁……？.txt"
+},
+{
+"type": "file",
+"name": "event340-04 第３話：夏日祭典的幫忙.txt"
+},
+{
+"type": "file",
+"name": "event340-05 第４話：祭典樂聲，傳到天際.txt"
+},
+{
+"type": "file",
+"name": "event340-06 第５話：雀躍的心與水球.txt"
+},
+{
+"type": "file",
+"name": "event340-07 結尾：心，彼此觸碰.txt"
 }
 ]
 }
