@@ -1935,6 +1935,14 @@
 },
 {
 "type": "file",
+"name": "30009 現搗麻糬，軟Q彈牙.txt"
+},
+{
+"type": "file",
+"name": "30010 誠心祈禱，繫上心願.txt"
+},
+{
+"type": "file",
 "name": "40001 熟悉的日常.txt"
 },
 {
@@ -1963,6 +1971,14 @@
 },
 {
 "type": "file",
+"name": "40008 在迎接嶄新的朝陽之前.txt"
+},
+{
+"type": "file",
+"name": "40009 開創未來.txt"
+},
+{
+"type": "file",
 "name": "50001 Roarin' Kids!!.txt"
 },
 {
@@ -1988,6 +2004,14 @@
 {
 "type": "file",
 "name": "50007 冰要大家一起分享.txt"
+},
+{
+"type": "file",
+"name": "50008 新年！Family的餐桌.txt"
+},
+{
+"type": "file",
+"name": "50009 羽子板冠軍大賽.txt"
 }
 ]
 },

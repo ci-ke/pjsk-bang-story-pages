@@ -1935,6 +1935,14 @@
 },
 {
 "type": "file",
+"name": "30009 Freshly Pounded, Chewy Mochi.txt"
+},
+{
+"type": "file",
+"name": "30010 Pray and Tie.txt"
+},
+{
+"type": "file",
 "name": "40001 The Usual Scene.txt"
 },
 {
@@ -1963,6 +1971,14 @@
 },
 {
 "type": "file",
+"name": "40008 Before We Welcome the New Sun.txt"
+},
+{
+"type": "file",
+"name": "40009 Open the Future.txt"
+},
+{
+"type": "file",
 "name": "50001 Roarin' Kids!!.txt"
 },
 {
@@ -1988,6 +2004,14 @@
 {
 "type": "file",
 "name": "50007 Ice Cream for Everyone.txt"
+},
+{
+"type": "file",
+"name": "50008 New Year! The Family Table.txt"
+},
+{
+"type": "file",
+"name": "50009 Hagoita Champion Showdown.txt"
 }
 ]
 },
