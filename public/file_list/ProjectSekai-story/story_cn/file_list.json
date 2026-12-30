@@ -761,6 +761,10 @@
 },
 {
 "type": "file",
+"name": "talk_event_191.txt"
+},
+{
+"type": "file",
 "name": "talk_grade1.txt"
 },
 {
@@ -1566,6 +1570,10 @@
 {
 "type": "file",
 "name": "1293_日野森志步_R2 推荐的是酱油拉面 (event_188).txt"
+},
+{
+"type": "file",
+"name": "1307_日野森志步_R4 如阳光般的此刻.txt"
 }
 ]
 },
@@ -1756,6 +1764,10 @@
 {
 "type": "file",
 "name": "1304_花里实乃理_R2 期望再会的日子 (event_190).txt"
+},
+{
+"type": "file",
+"name": "1309_花里实乃理_R4 寄托心意的舞蹈 (event_191).txt"
 }
 ]
 },
@@ -2528,6 +2540,10 @@
 {
 "type": "file",
 "name": "1296_小豆泽心羽_R4 惊险追逐 (event_189).txt"
+},
+{
+"type": "file",
+"name": "1313_小豆泽心羽_R2 关于鬼怪的回忆 (event_191).txt"
 }
 ]
 },
@@ -3102,6 +3118,10 @@
 {
 "type": "file",
 "name": "1288_青柳冬弥_R2 搭档所托之物 (event_187).txt"
+},
+{
+"type": "file",
+"name": "1310_青柳冬弥_R4 困难重重的朗读 (event_191).txt"
 }
 ]
 },
@@ -3292,6 +3312,10 @@
 {
 "type": "file",
 "name": "1282_天马司_R3 能为伙伴做的事 (event_185).txt"
+},
+{
+"type": "file",
+"name": "1312_天马司_R3 宿命的对决 (event_191).txt"
 }
 ]
 },
@@ -3490,6 +3514,10 @@
 {
 "type": "file",
 "name": "1298_凤笑梦_R3 香甜有趣的朋友！ (event_189).txt"
+},
+{
+"type": "file",
+"name": "1308_凤笑梦_R4 我的归宿.txt"
 }
 ]
 },
@@ -5058,6 +5086,10 @@
 {
 "type": "file",
 "name": "1305_镜音铃_RB Happy Anniversary！！2026.txt"
+},
+{
+"type": "file",
+"name": "1311_镜音铃 (VBS)_R4 为努力的你加油 (event_191).txt"
 }
 ]
 },
@@ -13170,6 +13202,44 @@
 "name": "190-08 岔路.txt"
 }
 ]
+},
+{
+"type": "dir",
+"name": "191 新年祝福，祈愿之舞 (Mix_花里实乃理)",
+"children": [
+{
+"type": "file",
+"name": "191-01 祭祀的神社.txt"
+},
+{
+"type": "file",
+"name": "191-02 不断增加的帮手.txt"
+},
+{
+"type": "file",
+"name": "191-03 化支持为力量.txt"
+},
+{
+"type": "file",
+"name": "191-04 热热闹闹做准备.txt"
+},
+{
+"type": "file",
+"name": "191-05 最后的心愿.txt"
+},
+{
+"type": "file",
+"name": "191-06 庆典之夜.txt"
+},
+{
+"type": "file",
+"name": "191-07 献给鬼之神.txt"
+},
+{
+"type": "file",
+"name": "191-08 新年要面带笑容.txt"
+}
+]
 }
 ]
 },
@@ -15828,6 +15898,18 @@
 {
 "type": "file",
 "name": "443 HAPPY ANNIVERSARY演唱会 镜音连 2026.txt"
+},
+{
+"type": "file",
+"name": "444 HAPPY NEW YEAR 2027演唱会上篇.txt"
+},
+{
+"type": "file",
+"name": "445 新年祝福，祈愿之舞 后日谈·演唱会 (event_191).txt"
+},
+{
+"type": "file",
+"name": "447 HAPPY NEW YEAR 2027演唱会下篇.txt"
 }
 ]
 }

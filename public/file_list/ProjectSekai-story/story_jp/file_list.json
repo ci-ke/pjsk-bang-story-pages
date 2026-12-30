@@ -901,6 +901,10 @@
 },
 {
 "type": "file",
+"name": "talk_event_232.txt"
+},
+{
+"type": "file",
 "name": "talk_grade1.txt"
 },
 {
@@ -1588,6 +1592,10 @@
 {
 "type": "file",
 "name": "1488_望月穂波_RB Happy Birthday！！2026.txt"
+},
+{
+"type": "file",
+"name": "1520_望月穂波_R2 美化委員の知恵袋 (event_232).txt"
 }
 ]
 },
@@ -1814,6 +1822,10 @@
 {
 "type": "file",
 "name": "1487_日野森志歩_R2 この夢を目指して (event_220).txt"
+},
+{
+"type": "file",
+"name": "1521_日野森志歩_RB Happy Birthday！！2027.txt"
 }
 ]
 },
@@ -2480,6 +2492,10 @@
 {
 "type": "file",
 "name": "1497_桃井愛莉_R4 見落としたもの (event_225).txt"
+},
+{
+"type": "file",
+"name": "1514_桃井愛莉_R4 希望を届けるための希望を.txt"
 }
 ]
 },
@@ -2702,6 +2718,10 @@
 {
 "type": "file",
 "name": "1506_日野森雫_RB Happy Birthday！！2026.txt"
+},
+{
+"type": "file",
+"name": "1517_日野森雫_R4 とっておきのお雑煮 (event_232).txt"
 }
 ]
 },
@@ -2932,6 +2952,10 @@
 {
 "type": "file",
 "name": "1505_小豆沢こはね_R2 頼りになる味方 (event_228).txt"
+},
+{
+"type": "file",
+"name": "1515_小豆沢こはね_R4 変わり続ける『私』へ.txt"
 }
 ]
 },
@@ -4058,6 +4082,10 @@
 {
 "type": "file",
 "name": "1511_鳳えむ_R2 奇跡の結晶を探して (event_229).txt"
+},
+{
+"type": "file",
+"name": "1516_鳳えむ_R4 笑顔のはっぴーにゅーいやー (event_232).txt"
 }
 ]
 },
@@ -4724,6 +4752,10 @@
 {
 "type": "file",
 "name": "1489_宵崎奏_R4 暗闇の果てに (event_223).txt"
+},
+{
+"type": "file",
+"name": "1519_宵崎奏_R3 手強いひと口 (event_232).txt"
 }
 ]
 },
@@ -6564,6 +6596,10 @@
 {
 "type": "file",
 "name": "1494_MEIKO_RB Happy Anniversary！！2026.txt"
+},
+{
+"type": "file",
+"name": "1518_MEIKO (WxS)_R4 伝説の餅つき職人！？ (event_232).txt"
 }
 ]
 },
@@ -15882,6 +15918,44 @@
 "name": "231-20 バーチャル・シンガー  Memories 20.txt"
 }
 ]
+},
+{
+"type": "dir",
+"name": "232 新春！すまいる大作戦☆ (Mix_鳳えむ)",
+"children": [
+{
+"type": "file",
+"name": "232-01 お正月の予定は.txt"
+},
+{
+"type": "file",
+"name": "232-02 きょうだいへの気持ちは.txt"
+},
+{
+"type": "file",
+"name": "232-03 思いがけない協力者.txt"
+},
+{
+"type": "file",
+"name": "232-04 あの日のあたし達.txt"
+},
+{
+"type": "file",
+"name": "232-05 すまいる大作戦！.txt"
+},
+{
+"type": "file",
+"name": "232-06 スペシャルなパーティーを！.txt"
+},
+{
+"type": "file",
+"name": "232-07 それぞれのサプライズ.txt"
+},
+{
+"type": "file",
+"name": "232-08 笑顔の幕開け.txt"
+}
+]
 }
 ]
 },
@@ -18972,6 +19046,26 @@
 {
 "type": "file",
 "name": "533 HAPPY ANNIVERSARYライブ レン 2026.txt"
+},
+{
+"type": "file",
+"name": "534 カウントダウン2027ライブ.txt"
+},
+{
+"type": "file",
+"name": "535 ハッピーニューイヤー2027ライブ前編.txt"
+},
+{
+"type": "file",
+"name": "536 ハッピーニューイヤー2027ライブ後編.txt"
+},
+{
+"type": "file",
+"name": "537 新春！すまいる大作戦☆ アフターライブ (event_232).txt"
+},
+{
+"type": "file",
+"name": "538 HAPPY BIRTHDAYライブ 志歩 2027.txt"
 }
 ]
 }
